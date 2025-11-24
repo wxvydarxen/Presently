@@ -1,0 +1,8 @@
+{
+  "name": "Presently",
+  "description": "An AI-powered coach that analyzes your public speaking skills in real-time using your camera and microphone. It provides detailed feedback on your content, communication, and delivery for both presentations and interviews.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
